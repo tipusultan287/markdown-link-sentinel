@@ -1,0 +1,36 @@
+{
+  "name": "@tipusultan287/markdown-link-sentinel",
+  "version": "0.1.0",
+  "description": "A fast CLI that finds broken Markdown links, missing anchors, and bad image paths.",
+  "type": "module",
+  "bin": {
+    "md-link-sentinel": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.js",
+    "lint": "tsc -p tsconfig.json --noEmit",
+    "prepack": "npm run build"
+  },
+  "keywords": [
+    "markdown",
+    "links",
+    "docs",
+    "cli",
+    "documentation"
+  ],
+  "author": "tipusultan287",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
